@@ -5,16 +5,12 @@
 
 packages:
 - completed:
-    commit: e515c3e123342d8fd3d57662ab9c6efedcece07c
-    git: https://github.com/jrclogic/SMCDEL.git
-    name: smcdel
+    hackage: smcdel-1.4.0@sha256:1370a67203e62bb0d131d412a0ce4207b38c53854254dbe43569fb7159a350f8,8885
     pantry-tree:
-      sha256: cf6f17a7d14b5197253f6b073403a90b48a32408d17c1af5e874e9f72e4d97e9
-      size: 6084
-    version: 1.4.0
+      sha256: 05022eec4abb6ebd47855e4109ab77727f3dcada0cd9b64c60743d384032c29a
+      size: 9221
   original:
-    commit: e515c3e123342d8fd3d57662ab9c6efedcece07c
-    git: https://github.com/jrclogic/SMCDEL.git
+    hackage: smcdel-1.4.0
 - completed:
     hackage: HasCacBDD-0.4.0.0@sha256:245efb0573f14193488c8baa08a5e1384f76fecfc149deecbbe15427b4d71844,1867
     pantry-tree:

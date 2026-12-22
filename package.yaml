@@ -19,7 +19,7 @@ dependencies:
 - containers
 - deepseq
 - HasCacBDD >= 0.4.0.0 && < 0.5
-- smcdel
+- smcdel >= 1.4.0
 - text
 
 ghc-options:
